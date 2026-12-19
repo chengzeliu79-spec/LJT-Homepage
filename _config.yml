@@ -34,7 +34,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?hl=en&amp;user=tbK9jl4AAAAJ&amp;view_op=list_works&amp;sortby=pubdate"
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
@@ -322,9 +322,9 @@ whitelist:
 #  Path (examples)
 #  - Archive page should exist at path when using Liquid method or you can
 #    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path>/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path>/my-awesome-category/index.html ~> path: /
+#  - tags/my-awesome-tag/index.html ~> path: /tags/
+#  - categories/my-awesome-category/index.html ~> path: /categories/
+#  - my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
   path: /categories/
@@ -348,6 +348,6 @@ tag_archive:
 # - https://jch.penibelst.de/
 compress_html:
   clippings: all
-  comments: ["&lt;!-- ", " --&gt;"]
+  comments: ["\u003c!-- ", " --\u003e"]
   ignore:
     envs: development
